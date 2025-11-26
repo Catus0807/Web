@@ -1,0 +1,106 @@
+/* * File CSS cho trang Admin (VietReview 5.0)
+ * Font: 'Be Vietnam Pro'
+ */
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Menu */
+.admin-sidebar {
+    width: 260px;
+    background-color: #212529;
+    color: #fff;
+    flex-shrink: 0;
+    padding-top: 1rem;
+}
+
+.admin-sidebar .sidebar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    padding: 1rem 0;
+    color: #fff;
+    text-decoration: none;
+}
+.admin-sidebar .sidebar-brand i {
+    color: #0d6efd;
+}
+
+.admin-sidebar .nav-link {
+    color: #adb5bd;
+    padding: 0.85rem 1.5rem;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+.admin-sidebar .nav-link i {
+    margin-right: 0.75rem;
+    width: 24px;
+    font-size: 1.1rem;
+}
+
+.admin-sidebar .nav-link:hover {
+    background-color: #343a40;
+    color: #fff;
+}
+
+.admin-sidebar .nav-link.active {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.admin-sidebar .sidebar-heading {
+    padding: 0.5rem 1.5rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #6c757d;
+}
+
+/* Admin Content */
+.admin-content {
+    flex-grow: 1;
+    padding: 0;
+}
+
+/* Admin Topbar */
+.admin-topbar {
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.admin-topbar .dropdown-toggle {
+    color: #333;
+    text-decoration: none;
+}
+.admin-topbar .dropdown-toggle img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Main Content Wrapper */
+.admin-main-content {
+    padding: 1.5rem;
+}
+
+/* Thống kê dashboard */
+.stat-card {
+    border: none;
+    border-left: 5px solid #0d6efd;
+}
+
+/* Style cho CKEditor */
+.ck-editor__editable_inline {
+    min-height: 300px;
+}
